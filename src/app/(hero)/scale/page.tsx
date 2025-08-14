@@ -8,6 +8,6 @@ export const metadata: Metadata = {
 }
 export default function Page() {
   return (
-    <Hero imgUrl={img3} altTxt="scale" content="scale your business" />
+    <Hero imgUrl={img3} altTxt="scale" content="Scale your app to infinity!" />
   )
 }

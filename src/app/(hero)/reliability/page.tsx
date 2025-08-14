@@ -9,6 +9,6 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <Hero imgUrl={img3} altTxt="hero" content="Reliablity Professional Cloud Hosting" />
+    <Hero imgUrl={img3} altTxt="hero" content="Super high reliability hosting" />
   )
 }
